@@ -1,6 +1,8 @@
-Welcome to the DVM wiki!
+This is the project Wiki for the DVM IGL Project: 
 
-ON 2/4/1/15, please give accounts for what you have accomplished towards your personal assignments for the week.  
+
+
+ON 2/5/16, please give accounts for what you have accomplished towards your personal assignments for the week.  
 
 Adarsh:
 

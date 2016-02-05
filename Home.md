@@ -4,7 +4,8 @@ This is the project Wiki for the DVM IGL Project:
 
 ON 2/5/16, please give accounts for what you have accomplished towards your personal assignments for the week.  
 
-Adarsh:
+Adarsh:I got some information on the lightest metal in the world, and realized that we needed more to compare the data. 
+For next week I am going to show the code to my CS101 professor to help up read python and I am going to look up properties of materials 
 
 Chris: 
 

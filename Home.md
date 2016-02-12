@@ -29,6 +29,6 @@ Chris+Sophie-ask for data they used in the paper and try running the code on the
 
 Sophie-upload all the aweseome documents that you already wrote to github!  
 
-Tyler+Adarsh-meet Monday at 8:45, work on: link to online databases, begin communicating with people about accessing their data.  Find databases and images. Work on reading the python portion of the code, try to write simple functions that do similar things.   Meet with Dr. davidson 3 pm Thursday 165 AH.  
+Tyler+Adarsh-meet Monday at 8:45, work on: link to online databases, begin communicating with people about accessing their data.  Find databases and images. Work on reading the python portion of the code, try to write simple functions that do similar things.   Meet with Dr. davidson 3 pm Thursday 165 AH.  Bring all your questions about why you can't read or reproduce similar examples to their code to Dr. D. 
 
 Adarsh: put the link about hardness data sets/properties on this github Wiki.  

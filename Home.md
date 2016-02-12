@@ -25,10 +25,10 @@ Idea: find a type of data that will require minimal changes to their code to tes
 
 In the meantime, try running their code on the same type of data/same data.  
 
-Chris+Sophie-ask for data they used in the paper and try running the code on the same data, Make it clear in the email you've read the paper and want to know exactly what datasets they got from the online databases (shows you've put in effort).   Meet Tuesday at 4:30 in Grainger.  Message Nima and talk about how things went.  Play with the code.  Play with the code.  Try writing similar things, small functions together.  
+Chris+Sophie-ask for data they used in the paper and try running the code on the same data, Make it clear in the email you've read the paper and want to know exactly what datasets they got from the online databases (shows you've put in effort).   Meet Tuesday at 4:30 in Grainger.  Message Nima and talk about how things went.  Play with the code.  Try writing similar things, small functions together.  It is better to understand 4 lines of code perfectly than 90 lines vaguely.  The speed comes with practice. 
 
-Sophie-upload all the documents that you already wrote to github!  
+Sophie-upload all the aweseome documents that you already wrote to github!  
 
 Tyler+Adarsh-meet Monday at 8:45, work on: link to online databases, begin communicating with people about accessing their data.  Find databases and images. Work on reading the python portion of the code, try to write simple functions that do similar things.   Meet with Dr. davidson 3 pm Thursday 165 AH.  
 
-Adarsh: put the link about hardness on this github.  
+Adarsh: put the link about hardness data sets/properties on this github Wiki.  

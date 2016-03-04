@@ -32,3 +32,11 @@ Sophie-upload all the aweseome documents that you already wrote to github!
 Tyler+Adarsh-meet Monday at 8:45, work on: link to online databases, begin communicating with people about accessing their data.  Find databases and images. Work on reading the python portion of the code, try to write simple functions that do similar things.   Meet with Dr. davidson 3 pm Thursday 165 AH.  Bring all your questions about why you can't read or reproduce similar examples to their code to Dr. D. 
 
 Adarsh: put the link about hardness data sets/properties on this github Wiki.  
+
+2/26/15
+
+Database Links: 
+
+EM Data Base: http://www.emdatabank.org/search.html
+Biological Database: https://www.ebi.ac.uk/pdbe/emdb/
+EM Navigator: http://pdbj.org/emnavi/

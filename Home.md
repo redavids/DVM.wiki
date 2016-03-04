@@ -35,6 +35,10 @@ Adarsh: put the link about hardness data sets/properties on this github Wiki.
 
 2/26/15
 
+The two problems we are experiencing this week is getting the boost library sorted out and the amuNameSpace library deciphered. We found the online distribution of Boost and Tyler currently has it download however, the code still has not been complied correctly. 
+
+Our idea going forward is to attempt to figure out the boost library and then once the only errors are from the NameSpace library we can determine which functions are not correctly being utilized and see if UIUC/Dr.Davidson have knowledge on possibly gathering these functions into a NameSpace library of our own assuming AMU does not respond with it. We are planning on meeting this week to go over our findings and continue getting the code running on all of the group's computers.
+
 Database Links: 
 
 EM Data Base: http://www.emdatabank.org/search.html

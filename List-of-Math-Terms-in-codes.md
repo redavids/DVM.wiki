@@ -23,7 +23,7 @@ Vertex map
 
 **_(SEDT)-SignedEuclideanDistanceTransform.C:_**
 
-Signed Euclidean distance
+Signed Euclidean distance: see https://en.wikipedia.org/wiki/Distance_transform for now....
 
 Phase value
 

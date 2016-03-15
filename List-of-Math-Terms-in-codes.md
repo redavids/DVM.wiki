@@ -1,6 +1,6 @@
 # List of Math Terms:
 
-Note (Dr. D) all terms on here that end with .C or .hpp and so on are not math terms, but we will eventually find out exactly what they are doing and put that on here. 
+Note (Dr. D) all terms on here that end with .C or .hpp and so on are not math terms, but instead pieces in the software.  I can guess what some of them are doing, but guessing is not knowing.  We will eventually find out exactly what they are doing and put that on here then. 
 
 **_PersistencePairs.C:_**
 

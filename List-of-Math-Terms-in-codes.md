@@ -27,6 +27,8 @@ Field path
 
 Chain Complex Extraction
 
+Critical Cell: 
+
 Traversals
 
 Vertex map
